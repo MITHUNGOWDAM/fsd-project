@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #f8fafc;
+}
+
+/* Custom styles for priority colors */
+.bg-high-light { background-color: #fef2f2; }
+.bg-medium-light { background-color: #fff7ed; }
+.bg-low-light { background-color: #f0fdf4; }
+
+.border-high { border-left-color: #ef4444; }
+.border-medium { border-left-color: #f97316; }
+.border-low { border-left-color: #22c55e; }
+
+.text-high { color: #ef4444; }
+.text-medium { color: #f97316; }
+.text-low { color: #22c55e; }
