@@ -8,7 +8,7 @@ import TaskForm from './components/TaskForm';
 import TaskList from './components/TaskList';
 import { Activity, LogOut } from 'lucide-react';
 
-const API_URL = 'http://localhost:5000/tasks';
+const API_URL = import.meta.env.VITE_API_URL ? `${import.meta.env.VITE_API_URL}/tasks` : 'http://localhost:5000/tasks';
 
 const ProtectedRoute = ({ children }) => {
   const { user } = useAuth();
